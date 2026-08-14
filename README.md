@@ -43,6 +43,8 @@ Abra `http://127.0.0.1:8000`. Um workflow de GitHub Pages está em `.github/work
 
 ```text
 docs/                 teoria, laboratórios, avaliação e referências
+diario/               anotações de aprendizagem do aluno
+entregas/             passaporte preenchido e evidências da conclusão
 notebooks/            notebooks importáveis no Databricks
 .github/workflows/    publicação automática do site
 mkdocs.yml            navegação e identidade visual

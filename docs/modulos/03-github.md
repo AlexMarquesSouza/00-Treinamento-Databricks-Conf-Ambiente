@@ -21,8 +21,10 @@ O repositório do professor é um **template**: ele serve como modelo, mas não 
 6. Para a disciplina, escolha **Private**, salvo orientação diferente do professor.
 7. Clique em **Create repository**. Não é necessário adicionar README nem `.gitignore`: eles já vêm do template.
 8. Confirme que o novo endereço começa com seu usuário, e não com `AlexMarquesSouza`.
-9. Verifique se as pastas `docs`, `notebooks` e `diario` aparecem em sua cópia.
-10. Em **Settings → Collaborators**, adicione somente o professor ou pessoas autorizadas, conforme a regra da turma.
+9. Verifique se as pastas `docs`, `notebooks`, `diario` e `entregas` aparecem em sua cópia.
+10. Abra **Settings → Collaborators → Add people**.
+11. Adicione o usuário do professor `AlexMarquesSouza` e envie o convite.
+12. Confirme que nenhuma outra pessoa desconhecida possui acesso.
 
 !!! tip "Atalho direto"
     Se o botão não for encontrado, use [Criar meu repositório a partir do template](https://github.com/new?template_name=00-Treinamento-Databricks-Conf-Ambiente&template_owner=AlexMarquesSouza).
@@ -33,10 +35,15 @@ Nunca faça commit de `.env`, `.databrickscfg`, tokens, senhas ou datasets com d
 
 ## Agora é com você
 
-Abra `diario/parte-00.md` pelo editor web de **sua cópia**. Preencha a seção “O que aprendi” com duas observações e registre uma dúvida. Faça o primeiro commit com a mensagem `docs: inicia diario da parte 00`.
+1. Abra `diario/parte-00.md` pelo editor web de **sua cópia**. Preencha “O que aprendi” com duas observações e registre uma dúvida.
+2. Abra `entregas/passaporte-parte-00.md` e preencha a identificação acadêmica e as evidências dos módulos 00, 01 e 02.
+3. Faça um único commit com a mensagem `docs: inicia diario e passaporte da parte 00`.
+
+!!! warning "Edite a cópia correta"
+    O arquivo entregue é `entregas/passaporte-parte-00.md`. O arquivo `docs/avaliacao/passaporte.md` pertence ao conteúdo do site e deve permanecer inalterado.
 
 ## Evidência
 
-Registre a URL de sua cópia apenas se ela puder ser compartilhada com o professor. Anote também o nome do repositório e o hash curto do primeiro commit.
+No passaporte, registre o nome do repositório, o hash curto do primeiro commit e se o convite do professor foi enviado. Como o repositório é privado, envie a URL somente ao professor.
 
-[Próximo: conectar o GitHub →](05-integracao-git.md)
+[Próximo: conectar o GitHub →](04-integracao-git.md)

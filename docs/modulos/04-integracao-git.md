@@ -47,10 +47,14 @@ Use PAT somente se o GitHub App não for suportado no seu tipo de conta. Prefira
 
 ## Agora é com você
 
-Já em sua branch, abra `diario/parte-00.md` dentro do Git folder e acrescente uma linha sobre a integração. Ainda não faça commit: essa mudança será versionada junto com o primeiro notebook no módulo de fluxo Git.
+Já em sua branch:
+
+1. Abra `diario/parte-00.md` e acrescente uma linha sobre a integração.
+2. Abra `entregas/passaporte-parte-00.md` e preencha a linha do módulo 04.
+3. Ainda não faça commit: essas mudanças serão versionadas junto com o primeiro notebook no módulo de fluxo Git.
 
 ## Evidência
 
 Anote: método usado (`GitHub App` ou `PAT`), nome do Git folder, nome da branch e confirmação de que o conteúdo do template foi clonado. Nunca registre o token.
 
-[Próximo: primeiro notebook →](03-primeiro-notebook.md)
+[Próximo: primeiro notebook →](05-primeiro-notebook.md)

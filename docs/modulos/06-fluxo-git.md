@@ -37,7 +37,7 @@ Crie no Git folder um notebook `notebooks/saudacao.py` com uma célula que impri
 
 ## Evidência
 
-Registre nome da branch, hashes curtos dos dois commits e URL/número do pull request.
+Atualize a linha do módulo 06 em `entregas/passaporte-parte-00.md` com o nome da branch, hashes curtos dos dois commits e URL/número do pull request. Inclua essa atualização em um commit antes de concluir a entrega.
 
 ## Regras de equipe
 

@@ -1,6 +1,17 @@
 # Passaporte de conclusão — Parte 00
 
-Copie este arquivo para seu repositório em `entregas/passaporte-parte-00.md` e preencha sem incluir dados sensíveis.
+O template já contém sua cópia de trabalho em:
+
+```text
+entregas/passaporte-parte-00.md
+```
+
+É **esse arquivo da pasta `entregas`** que você deve editar. Não altere `docs/avaliacao/passaporte.md`: ele é o modelo exibido pelo site.
+
+Nos módulos 00, 01 e 02, mantenha anotações temporárias. Depois de criar seu repositório no módulo 03, transfira essas respostas para o passaporte. A partir do módulo 04, edite o passaporte dentro do Git folder, sempre em sua branch.
+
+!!! info "Como registrar uma evidência"
+    Escreva uma resposta curta e verificável na coluna “Registro do aluno”. Quando solicitado, inclua nome da branch, hash curto do commit ou número do pull request. Não cole senhas, tokens, OTP, URL privada do workspace nem dados pessoais desnecessários.
 
 ## Identificação acadêmica
 

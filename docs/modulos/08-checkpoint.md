@@ -9,7 +9,8 @@
 3. Execute todas as células em ordem.
 4. Resolva qualquer falha usando [solução de problemas](../troubleshooting.md).
 5. Acrescente seu resultado ao diário, em uma branch nova.
-6. Faça commit, push e abra um pull request.
+6. Preencha a linha do módulo 08 e a autoavaliação em `entregas/passaporte-parte-00.md`.
+7. Faça commit, push e abra um pull request.
 
 ## Desafio final
 
@@ -39,3 +40,21 @@ Você está pronto quando:
 
 Guarde a URL do workspace e do repositório. Não apague o Git folder: ele será o ponto de partida da **Parte 01 — Treinamento Databricks Júnior**, com fundamentos de Lakehouse, Spark DataFrames, SQL e Delta Lake.
 
+## Entrega ao professor
+
+Antes de enviar, confirme:
+
+1. O repositório está **Private**.
+2. `AlexMarquesSouza` aparece em **Settings → Collaborators**. Se o convite estiver pendente, avise o professor.
+3. O arquivo preenchido é `entregas/passaporte-parte-00.md`.
+4. Seus commits e sua branch aparecem no GitHub.
+5. O pull request final contém os notebooks, o diário, `SEGURANCA.md` e o passaporte.
+6. Nenhum segredo ou dado pessoal foi versionado.
+
+Envie ao professor somente:
+
+- seu nome e turma;
+- URL do repositório privado;
+- URL do pull request final.
+
+O professor, como colaborador, poderá conferir o passaporte, histórico de commits, branches, notebooks e pull request diretamente no GitHub.

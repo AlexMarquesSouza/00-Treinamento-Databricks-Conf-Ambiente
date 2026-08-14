@@ -49,9 +49,9 @@ nav:
   - 00 — Boas-vindas: modulos/00-boas-vindas.md
   - 01 — Conta Free Edition: modulos/01-conta-free-edition.md
   - 02 — Workspace: modulos/02-workspace.md
-  - 03 — Preparar GitHub: modulos/04-github.md
-  - 04 — Conectar GitHub: modulos/05-integracao-git.md
-  - 05 — Primeiro notebook: modulos/03-primeiro-notebook.md
+  - 03 — Preparar GitHub: modulos/03-github.md
+  - 04 — Conectar GitHub: modulos/04-integracao-git.md
+  - 05 — Primeiro notebook: modulos/05-primeiro-notebook.md
   - 06 — Fluxo Git: modulos/06-fluxo-git.md
   - 07 — Segurança: modulos/07-seguranca.md
   - 08 — Checkpoint final: modulos/08-checkpoint.md

@@ -1,6 +1,6 @@
 # 05 — Primeiro notebook com Python e SQL
 
-**Tempo:** 55 min · **Meta:** executar células em compute serverless e criar uma tabela temporária.
+**Tempo:** 55 min · **Meta:** executar células em compute serverless dentro do Git folder e criar uma tabela temporária.
 
 ## Aprenda
 
@@ -49,7 +49,7 @@ O DataFrame e a view temporária existem apenas na sessão atual. Ainda não cri
 
 ## Evidência
 
-Registre: quantidade final de estudantes, média encontrada e nome de quem teve a maior nota.
+Em `entregas/passaporte-parte-00.md`, registre na linha do módulo 05: quantidade final de estudantes, média encontrada e nome de quem teve a maior nota.
 
 !!! success "Código versionável desde o início"
     Como o notebook foi criado dentro do Git folder e na branch do aluno, ele aparecerá como alteração pendente. No próximo módulo você versionará o notebook junto com o diário.

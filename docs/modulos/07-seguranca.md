@@ -38,10 +38,9 @@ Um colega commitou um token e depois apagou a linha em outro commit. Responda:
 
 ## Evidência
 
-Registre as respostas e o hash do commit que adicionou `SEGURANCA.md`.
+Registre as respostas e o hash do commit que adicionou `SEGURANCA.md` na linha do módulo 07 de `entregas/passaporte-parte-00.md`.
 
 !!! danger "Se você expôs um segredo real"
     Revogue-o imediatamente no serviço emissor, gere outro apenas se necessário, informe o professor sem enviar o valor e verifique logs de uso. Trate o segredo como comprometido mesmo que o commit seja apagado.
 
 [Próximo: checkpoint final →](08-checkpoint.md)
-

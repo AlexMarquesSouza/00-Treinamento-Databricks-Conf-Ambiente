@@ -41,4 +41,4 @@ Crie dentro de `databricks-estudos` duas subpastas: `rascunhos` e `entregas`. De
 
 Anote os nomes das duas pastas e sua resposta. Capturas são opcionais; se fizer uma, oculte e-mail e URL.
 
-[Próximo: preparar o GitHub →](04-github.md)
+[Próximo: preparar o GitHub →](03-github.md)
