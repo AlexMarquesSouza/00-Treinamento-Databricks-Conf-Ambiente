@@ -1,0 +1,63 @@
+site_name: Databricks do Zero — Parte 00
+site_description: Configuração do Databricks Free Edition e GitHub para estudantes
+site_author: Comunidade acadêmica
+repo_name: treinamento-databricks-parte-00
+# Gera links explícitos .html para o site funcionar também quando aberto via file://.
+use_directory_urls: false
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Usar tema escuro
+    - scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Usar tema claro
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+extra_javascript:
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+  - javascripts/mermaid.js
+nav:
+  - Início: index.md
+  - 00 — Boas-vindas: modulos/00-boas-vindas.md
+  - 01 — Conta Free Edition: modulos/01-conta-free-edition.md
+  - 02 — Workspace: modulos/02-workspace.md
+  - 03 — Primeiro notebook: modulos/03-primeiro-notebook.md
+  - 04 — Preparar GitHub: modulos/04-github.md
+  - 05 — Conectar GitHub: modulos/05-integracao-git.md
+  - 06 — Fluxo Git: modulos/06-fluxo-git.md
+  - 07 — Segurança: modulos/07-seguranca.md
+  - 08 — Checkpoint final: modulos/08-checkpoint.md
+  - Avaliação:
+      - Passaporte de conclusão: avaliacao/passaporte.md
+      - Gabarito do professor: avaliacao/gabarito-professor.md
+  - Solução de problemas: troubleshooting.md
+  - Glossário: glossario.md
+  - Fontes oficiais: referencias.md
