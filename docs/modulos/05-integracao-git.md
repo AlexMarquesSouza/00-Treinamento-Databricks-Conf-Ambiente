@@ -1,4 +1,4 @@
-# 05 — Conectar GitHub ao Databricks
+# 04 — Conectar GitHub ao Databricks
 
 **Tempo:** 50 min · **Meta:** autenticar pelo GitHub App e criar um Git folder.
 
@@ -14,7 +14,7 @@ A Databricks recomenda o **Databricks GitHub App** para contas hospedadas no Git
 4. Selecione **GitHub**, marque **Link Git account** e clique em **Link**.
 5. No GitHub, autorize o aplicativo Databricks.
 6. Instale o aplicativo em sua conta e prefira **Only select repositories**.
-7. Selecione apenas `databricks-estudos` e conclua.
+7. Selecione apenas `databricks-estudos-SEU-USUARIO`, criado a partir do template, e conclua.
 
 ![Tela oficial para vincular a conta GitHub no Databricks](https://docs.databricks.com/aws/en/assets/images/link-github-account-in-databricks-84d9bb46388cb43b8283939751b4edd8.png)
 
@@ -22,14 +22,24 @@ A Databricks recomenda o **Databricks GitHub App** para contas hospedadas no Git
 
 ## Faça comigo: clonar como Git folder
 
-1. Copie no GitHub a URL HTTPS do repositório, no formato `https://github.com/USUARIO/databricks-estudos.git`.
+1. Abra **sua cópia** no GitHub e copie a URL HTTPS, no formato `https://github.com/USUARIO/databricks-estudos-USUARIO.git`. Não copie a URL do repositório do professor.
 2. No Databricks, abra sua pasta pessoal em **Workspace**.
 3. Clique em **Create → Git folder**.
-4. Cole a URL, selecione GitHub e use `databricks-estudos` como nome.
+4. Cole a URL, selecione GitHub e mantenha um nome que identifique sua cópia.
 5. Clique em **Create Git folder**.
-6. Confirme que README, `.gitignore` e `diario/parte-00.md` aparecem.
+6. Confirme que README, `.gitignore`, `docs`, `notebooks` e `diario/parte-00.md` aparecem.
 
 A sequência segue a documentação oficial de [conexão do provedor Git](https://docs.databricks.com/aws/en/repos/get-access-tokens-from-git-provider) e de [criação de Git folders](https://docs.databricks.com/aws/en/repos/git-operations-with-repos).
+
+## Crie sua branch antes de editar
+
+1. Dentro do Git folder, clique no indicador de branch/Git.
+2. Clique em **Create branch**.
+3. Use `aluno/SEU-USUARIO/parte-00`, sem espaços ou acentos.
+4. Escolha `main` como branch de origem e confirme.
+5. Verifique se o nome da nova branch aparece no indicador Git.
+
+Daqui em diante, todas as alterações práticas desta parte devem acontecer nessa branch, nunca diretamente em `main`.
 
 ## Plano B: PAT
 
@@ -37,11 +47,10 @@ Use PAT somente se o GitHub App não for suportado no seu tipo de conta. Prefira
 
 ## Agora é com você
 
-Abra `diario/parte-00.md` dentro do Git folder e acrescente uma linha sobre a integração. Ainda não faça commit: essa mudança será usada no próximo módulo.
+Já em sua branch, abra `diario/parte-00.md` dentro do Git folder e acrescente uma linha sobre a integração. Ainda não faça commit: essa mudança será versionada junto com o primeiro notebook no módulo de fluxo Git.
 
 ## Evidência
 
-Anote: método usado (`GitHub App` ou `PAT`), nome do Git folder e confirmação de que os três arquivos foram clonados. Nunca registre o token.
+Anote: método usado (`GitHub App` ou `PAT`), nome do Git folder, nome da branch e confirmação de que o conteúdo do template foi clonado. Nunca registre o token.
 
-[Próximo: fluxo Git →](06-fluxo-git.md)
-
+[Próximo: primeiro notebook →](03-primeiro-notebook.md)

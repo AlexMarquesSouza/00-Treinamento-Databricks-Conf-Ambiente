@@ -12,7 +12,7 @@ Na data de verificação deste curso: um SQL warehouse limitado a 2X-Small; R e 
 
 Workspace organiza artefatos de trabalho (arquivos/notebooks/Git folders); Catalog organiza e governa objetos de dados na hierarquia catálogo/schema/objeto.
 
-### Módulo 03
+### Módulo 05
 
 Com os dois registros sugeridos, valores dependem das notas criadas pelo aluno. Avaliar consulta, ordenação, explicação e não um número fixo. `display` apresenta resultados interativos; `%sql` troca a linguagem da célula; a temp view está vinculada à sessão.
 
@@ -35,4 +35,3 @@ Sim, o token permanece no histórico. A primeira ação é revogá-lo. Privacida
 ## Sugestão de aula
 
 Não peça screenshots com URL/e-mail. Prefira demonstração ao vivo ou hashes/PRs. Organize duplas apenas para revisão; cada estudante mantém seu próprio Git folder. Reserve os últimos 20 minutos para diagnóstico coletivo com o notebook de validação.
-

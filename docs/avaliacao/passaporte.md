@@ -16,9 +16,9 @@ Copie este arquivo para seu repositório em `entregas/passaporte-parte-00.md` e 
 | 00 | justificativa para uso da Free Edition | |
 | 01 | respostas sobre limites e novo login concluído | |
 | 02 | pastas e diferença entre Workspace e Catalog | |
-| 03 | quantidade, média e maior nota | |
-| 04 | nome/hash do primeiro commit | |
-| 05 | método e nome do Git folder | |
+| 03 | nome/hash do primeiro commit no repositório criado pelo template | |
+| 04 | método e nome do Git folder | |
+| 05 | quantidade, média e maior nota do primeiro notebook | |
 | 06 | branch, commits e pull request | |
 | 07 | resposta ao incidente e commit de segurança | |
 | 08 | resultado do notebook de validação | |
@@ -46,4 +46,3 @@ Copie este arquivo para seu repositório em `entregas/passaporte-parte-00.md` e 
 ## Declaração
 
 Confirmo que não incluí neste documento senhas, tokens, códigos OTP ou dados pessoais desnecessários.
-

@@ -1,4 +1,4 @@
-# 03 — Primeiro notebook com Python e SQL
+# 05 — Primeiro notebook com Python e SQL
 
 **Tempo:** 55 min · **Meta:** executar células em compute serverless e criar uma tabela temporária.
 
@@ -8,10 +8,12 @@ Um notebook combina código, texto e resultados. A linguagem padrão pode ser Py
 
 ## Faça comigo
 
-1. Em `Workspace → Users → seu usuário → databricks-estudos → rascunhos`, clique em **Create → Notebook**.
-2. Nomeie `meu_primeiro_notebook` e escolha Python.
-3. No seletor de compute, escolha **Serverless** se ainda não estiver selecionado.
-4. Execute cada célula com `Shift + Enter`.
+1. Em **Workspace**, abra o Git folder criado no módulo anterior. Confirme que ele pertence à sua cópia do repositório.
+2. Dentro do Git folder, abra a pasta `notebooks` e clique em **Create → Notebook**.
+3. Nomeie `meu_primeiro_notebook` e escolha Python.
+4. No seletor de compute, escolha **Serverless** se ainda não estiver selecionado.
+5. Confirme no indicador Git que você está em `aluno/SEU-USUARIO/parte-00`. Se aparecer `main`, volte ao módulo anterior e crie sua branch antes de editar.
+6. Execute cada célula com `Shift + Enter`.
 
 ```python
 nome = "Estudante Databricks"
@@ -49,6 +51,9 @@ O DataFrame e a view temporária existem apenas na sessão atual. Ainda não cri
 
 Registre: quantidade final de estudantes, média encontrada e nome de quem teve a maior nota.
 
+!!! success "Código versionável desde o início"
+    Como o notebook foi criado dentro do Git folder e na branch do aluno, ele aparecerá como alteração pendente. No próximo módulo você versionará o notebook junto com o diário.
+
 ## Teste rápido
 
 - Por que `display(df)` é útil em um notebook?
@@ -57,5 +62,4 @@ Registre: quantidade final de estudantes, média encontrada e nome de quem teve 
 
 Referências: [notebooks Databricks](https://docs.databricks.com/aws/en/notebooks/) e [tutorial oficial de consulta e visualização](https://docs.databricks.com/aws/en/getting-started/quick-start).
 
-[Próximo: preparar o GitHub →](04-github.md)
-
+[Próximo: fluxo Git →](06-fluxo-git.md)

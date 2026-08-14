@@ -19,14 +19,13 @@ Uma branch isola seu trabalho. Commit registra uma unidade coerente de mudança.
 ## Faça comigo
 
 1. Abra o Git folder no Databricks e clique no indicador de branch/Git.
-2. Clique em **Create branch**.
-3. Nomeie `aluno/seu-usuario/parte-00`, sem espaços ou acentos.
-4. Confirme que a alteração do diário feita no módulo anterior aparece como não commitada.
-5. Use a mensagem `docs: registra integracao com github`.
-6. Clique em **Commit & Push**.
-7. No GitHub, abra o repositório e crie um pull request da sua branch para `main`.
-8. Escreva título claro, resumo e como verificou a mudança.
-9. Se estiver trabalhando sozinho, revise os arquivos alterados antes do merge. Siga a regra definida pelo professor para integrar.
+2. Confirme que está em `aluno/SEU-USUARIO/parte-00`, criada antes das edições. Não continue se aparecer `main`.
+3. Confirme que a alteração do diário e o notebook `meu_primeiro_notebook` aparecem como não commitados.
+4. Use a mensagem `feat: adiciona primeiro notebook e registra integracao`.
+5. Clique em **Commit & Push**.
+6. No GitHub, abra o repositório e crie um pull request da sua branch para `main`.
+7. Escreva título claro, resumo e como verificou a mudança.
+8. Se estiver trabalhando sozinho, revise os arquivos alterados antes do merge. Siga a regra definida pelo professor para integrar.
 
 ![Diálogo Git oficial do Databricks com alterações para commit e push](https://docs.databricks.com/aws/en/assets/images/git-commit-push-3e3acc438be0b1b47c7a4540f5cca854.png)
 
@@ -34,7 +33,7 @@ Uma branch isola seu trabalho. Commit registra uma unidade coerente de mudança.
 
 ## Agora é com você
 
-Crie no Git folder um notebook `notebooks/saudacao.py` com uma célula que imprima seu primeiro nome e a data. Faça commit e push na mesma branch, usando uma mensagem diferente e específica. Verifique se o arquivo aparece no pull request.
+Crie no Git folder um notebook `notebooks/saudacao.py` com uma célula que imprima seu primeiro nome e a data. Faça commit e push na mesma branch, usando uma mensagem diferente e específica. Verifique se os dois notebooks aparecem no pull request.
 
 ## Evidência
 

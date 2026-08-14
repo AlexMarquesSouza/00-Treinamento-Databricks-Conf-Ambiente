@@ -16,7 +16,7 @@
         <link rel="prev" href="04-github.html">
       
       
-        <link rel="next" href="06-fluxo-git.html">
+        <link rel="next" href="03-primeiro-notebook.html">
       
       
       <link rel="icon" href="../assets/images/favicon.png">
@@ -24,7 +24,7 @@
     
     
       
-        <title>05 — Conectar GitHub - Databricks do Zero — Parte 00</title>
+        <title>04 — Conectar GitHub - Databricks do Zero — Parte 00</title>
       
     
     
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#05-conectar-github-ao-databricks" class="md-skip">
+        <a href="#04-conectar-github-ao-databricks" class="md-skip">
           Pular para conteúdo
         </a>
       
@@ -112,7 +112,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              05 — Conectar GitHub
+              04 — Conectar GitHub
             
           </span>
         </div>
@@ -322,34 +322,12 @@
   
   
     <li class="md-nav__item">
-      <a href="03-primeiro-notebook.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    03 — Primeiro notebook
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="04-github.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    04 — Preparar GitHub
+    03 — Preparar GitHub
     
   </span>
   
@@ -380,7 +358,7 @@
   
   
   <span class="md-ellipsis">
-    05 — Conectar GitHub
+    04 — Conectar GitHub
     
   </span>
   
@@ -393,7 +371,7 @@
   
   
   <span class="md-ellipsis">
-    05 — Conectar GitHub
+    04 — Conectar GitHub
     
   </span>
   
@@ -443,6 +421,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#crie-sua-branch-antes-de-editar" class="md-nav__link">
+    <span class="md-ellipsis">
+      Crie sua branch antes de editar
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#plano-b-pat" class="md-nav__link">
     <span class="md-ellipsis">
       Plano B: PAT
@@ -473,6 +460,28 @@
   
 </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="03-primeiro-notebook.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    05 — Primeiro notebook
+    
+  </span>
+  
+
+      </a>
     </li>
   
 
@@ -759,6 +768,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#crie-sua-branch-antes-de-editar" class="md-nav__link">
+    <span class="md-ellipsis">
+      Crie sua branch antes de editar
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#plano-b-pat" class="md-nav__link">
     <span class="md-ellipsis">
       Plano B: PAT
@@ -801,7 +819,7 @@
 
 
 
-<h1 id="05-conectar-github-ao-databricks">05 — Conectar GitHub ao Databricks<a class="headerlink" href="#05-conectar-github-ao-databricks" title="Permanent link">&para;</a></h1>
+<h1 id="04-conectar-github-ao-databricks">04 — Conectar GitHub ao Databricks<a class="headerlink" href="#04-conectar-github-ao-databricks" title="Permanent link">&para;</a></h1>
 <p><strong>Tempo:</strong> 50 min · <strong>Meta:</strong> autenticar pelo GitHub App e criar um Git folder.</p>
 <h2 id="aprenda">Aprenda<a class="headerlink" href="#aprenda" title="Permanent link">&para;</a></h2>
 <p>A Databricks recomenda o <strong>Databricks GitHub App</strong> para contas hospedadas no GitHub. Ele usa OAuth, permite limitar o acesso a repositórios específicos e evita que o aluno copie um token manualmente. PAT é alternativa para casos incompatíveis, não o caminho principal desta trilha.</p>
@@ -813,27 +831,36 @@
 <li>Selecione <strong>GitHub</strong>, marque <strong>Link Git account</strong> e clique em <strong>Link</strong>.</li>
 <li>No GitHub, autorize o aplicativo Databricks.</li>
 <li>Instale o aplicativo em sua conta e prefira <strong>Only select repositories</strong>.</li>
-<li>Selecione apenas <code>databricks-estudos</code> e conclua.</li>
+<li>Selecione apenas <code>databricks-estudos-SEU-USUARIO</code>, criado a partir do template, e conclua.</li>
 </ol>
 <p><img alt="Tela oficial para vincular a conta GitHub no Databricks" src="https://docs.databricks.com/aws/en/assets/images/link-github-account-in-databricks-84d9bb46388cb43b8283939751b4edd8.png" /></p>
 <p><em>Imagem da <a href="https://docs.databricks.com/aws/en/repos/get-access-tokens-from-git-provider">documentação oficial Databricks</a>. A interface pode mudar.</em></p>
 <h2 id="faca-comigo-clonar-como-git-folder">Faça comigo: clonar como Git folder<a class="headerlink" href="#faca-comigo-clonar-como-git-folder" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Copie no GitHub a URL HTTPS do repositório, no formato <code>https://github.com/USUARIO/databricks-estudos.git</code>.</li>
+<li>Abra <strong>sua cópia</strong> no GitHub e copie a URL HTTPS, no formato <code>https://github.com/USUARIO/databricks-estudos-USUARIO.git</code>. Não copie a URL do repositório do professor.</li>
 <li>No Databricks, abra sua pasta pessoal em <strong>Workspace</strong>.</li>
 <li>Clique em <strong>Create → Git folder</strong>.</li>
-<li>Cole a URL, selecione GitHub e use <code>databricks-estudos</code> como nome.</li>
+<li>Cole a URL, selecione GitHub e mantenha um nome que identifique sua cópia.</li>
 <li>Clique em <strong>Create Git folder</strong>.</li>
-<li>Confirme que README, <code>.gitignore</code> e <code>diario/parte-00.md</code> aparecem.</li>
+<li>Confirme que README, <code>.gitignore</code>, <code>docs</code>, <code>notebooks</code> e <code>diario/parte-00.md</code> aparecem.</li>
 </ol>
 <p>A sequência segue a documentação oficial de <a href="https://docs.databricks.com/aws/en/repos/get-access-tokens-from-git-provider">conexão do provedor Git</a> e de <a href="https://docs.databricks.com/aws/en/repos/git-operations-with-repos">criação de Git folders</a>.</p>
+<h2 id="crie-sua-branch-antes-de-editar">Crie sua branch antes de editar<a class="headerlink" href="#crie-sua-branch-antes-de-editar" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Dentro do Git folder, clique no indicador de branch/Git.</li>
+<li>Clique em <strong>Create branch</strong>.</li>
+<li>Use <code>aluno/SEU-USUARIO/parte-00</code>, sem espaços ou acentos.</li>
+<li>Escolha <code>main</code> como branch de origem e confirme.</li>
+<li>Verifique se o nome da nova branch aparece no indicador Git.</li>
+</ol>
+<p>Daqui em diante, todas as alterações práticas desta parte devem acontecer nessa branch, nunca diretamente em <code>main</code>.</p>
 <h2 id="plano-b-pat">Plano B: PAT<a class="headerlink" href="#plano-b-pat" title="Permanent link">&para;</a></h2>
 <p>Use PAT somente se o GitHub App não for suportado no seu tipo de conta. Prefira token <strong>fine-grained</strong>, expiração curta, acesso apenas ao repositório necessário e permissão <code>Contents: Read and write</code>. Nunca cole o token em notebook, chat, issue ou commit. Veja o procedimento atualizado na <a href="https://docs.databricks.com/aws/en/repos/get-access-tokens-from-git-provider#fine-grained-personal-access-token">documentação oficial</a>.</p>
 <h2 id="agora-e-com-voce">Agora é com você<a class="headerlink" href="#agora-e-com-voce" title="Permanent link">&para;</a></h2>
-<p>Abra <code>diario/parte-00.md</code> dentro do Git folder e acrescente uma linha sobre a integração. Ainda não faça commit: essa mudança será usada no próximo módulo.</p>
+<p>Já em sua branch, abra <code>diario/parte-00.md</code> dentro do Git folder e acrescente uma linha sobre a integração. Ainda não faça commit: essa mudança será versionada junto com o primeiro notebook no módulo de fluxo Git.</p>
 <h2 id="evidencia">Evidência<a class="headerlink" href="#evidencia" title="Permanent link">&para;</a></h2>
-<p>Anote: método usado (<code>GitHub App</code> ou <code>PAT</code>), nome do Git folder e confirmação de que os três arquivos foram clonados. Nunca registre o token.</p>
-<p><a href="06-fluxo-git.html">Próximo: fluxo Git →</a></p>
+<p>Anote: método usado (<code>GitHub App</code> ou <code>PAT</code>), nome do Git folder, nome da branch e confirmação de que o conteúdo do template foi clonado. Nunca registre o token.</p>
+<p><a href="03-primeiro-notebook.html">Próximo: primeiro notebook →</a></p>
 
 
 
@@ -871,7 +898,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Rodapé" >
         
           
-          <a href="04-github.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 04 — Preparar GitHub">
+          <a href="04-github.html" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 03 — Preparar GitHub">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -881,20 +908,20 @@
                 Anterior
               </span>
               <div class="md-ellipsis">
-                04 — Preparar GitHub
+                03 — Preparar GitHub
               </div>
             </div>
           </a>
         
         
           
-          <a href="06-fluxo-git.html" class="md-footer__link md-footer__link--next" aria-label="Próximo: 06 — Fluxo Git">
+          <a href="03-primeiro-notebook.html" class="md-footer__link md-footer__link--next" aria-label="Próximo: 05 — Primeiro notebook">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Próximo
               </span>
               <div class="md-ellipsis">
-                06 — Fluxo Git
+                05 — Primeiro notebook
               </div>
             </div>
             <div class="md-footer__button md-icon">

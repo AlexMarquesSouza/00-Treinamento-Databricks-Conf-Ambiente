@@ -21,9 +21,9 @@ Trilha introdutória, em português, para preparar estudantes de graduação par
 | 00. Boas-vindas | Entender o objetivo, as regras e o mapa da trilha |
 | 01. Conta | Criar e acessar o Databricks Free Edition |
 | 02. Workspace | Reconhecer a interface e organizar arquivos |
-| 03. Primeiro notebook | Executar Python e SQL em compute serverless |
-| 04. GitHub | Criar e proteger a conta e preparar um repositório |
-| 05. Integração Git | Conectar GitHub e clonar um Git folder |
+| 03. Preparar GitHub | Criar sua cópia segura a partir do template |
+| 04. Integração Git | Conectar GitHub e clonar um Git folder |
+| 05. Primeiro notebook | Executar Python e SQL dentro do Git folder |
 | 06. Fluxo Git | Criar branch, alterar, commit, push e pull request |
 | 07. Segurança | Aplicar práticas mínimas de dados e credenciais |
 | 08. Checkpoint | Validar o ambiente e liberar a Parte 01 |
@@ -51,4 +51,3 @@ mkdocs.yml            navegação e identidade visual
 ## Fontes e atualização
 
 As instruções operacionais apontam para documentação oficial e registram uma data de verificação. Como a interface SaaS muda, consulte [fontes oficiais e política de atualização](docs/referencias.md) antes de ministrar uma turma.
-
